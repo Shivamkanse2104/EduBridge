@@ -244,8 +244,8 @@ This project is licensed under the MIT License. See the LICENSE file for details
 ---
 
 ## 📬 Contact
-- LinkedIn: Shivam Kanse
-- Email: shivamkanse2104@gmail.com
+- LinkedIn: Meghana Karri
+- Email: karrimeghanareddy2020@gmail.com
 
 ## 📬 Contact
 LinkedIn: Shivam Kanse
